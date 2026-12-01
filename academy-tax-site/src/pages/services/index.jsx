@@ -1,0 +1,138 @@
+import { Link } from "react-router";
+
+export const meta = {
+  path: "services/index.html",
+  nav: "services",
+  title: "업무 분야",
+  desc: "학원 개원, 기장 대행, 사업장현황신고, 종합소득세, 강사 원천세·4대보험, 법인전환까지 학원 세무 업무 전체를 안내합니다.",
+  eyebrow: "업무 분야",
+  heroTitle: <>{"학원 운영의 단계마다"}<br />{"필요한 세무를 맡깁니다"}</>,
+  heroLead: "개원 준비부터 매달 장부, 1년 신고, 규모가 커진 뒤의 구조 설계까지. 업무를 누르면 대상, 진행 순서, 준비 자료, 주의할 점을 볼 수 있습니다.",
+  crumbs: "업무 분야",
+};
+
+export default function Page() {
+  return (
+    <>
+    <section className="section">
+      <div className="container">
+        <div className="reveal">
+          <Link className="svc-row" to="/services/opening.html">
+            <span className="num-badge">01</span>
+            <div>
+              <h3>개원 · 사업자등록</h3>
+              <p>교육청 학원 등록과 사업자등록 순서, 개인 · 공동 · 법인 선택, 인테리어 · 보증금 등 초기 비용 증빙을 정리합니다.</p>
+            </div>
+            <span className="link-arrow">자세히</span>
+          </Link>
+          {" "}
+          <Link className="svc-row" to="/services/bookkeeping.html">
+            <span className="num-badge">02</span>
+            <div>
+              <h3>기장 대행</h3>
+              <p>수강료 입금, 카드 · 현금영수증 매출, 임차료 · 강사료 · 교재비 지출을 매달 장부로 정리하고 월별 리포트를 드립니다.</p>
+            </div>
+            <span className="link-arrow">자세히</span>
+          </Link>
+          {" "}
+          <Link className="svc-row" to="/services/business-report.html">
+            <span className="num-badge">03</span>
+            <div>
+              <h3>사업장현황신고</h3>
+              <p>면세사업자가 매년 2월 10일까지 하는 신고입니다. 결제수단별 수입금액을 맞춰 보고 누락 · 중복 없이 신고합니다.</p>
+            </div>
+            <span className="link-arrow">자세히</span>
+          </Link>
+          {" "}
+          <Link className="svc-row" to="/services/income-tax.html">
+            <span className="num-badge">04</span>
+            <div>
+              <h3>종합소득세 · 절세 설계</h3>
+              <p>필요경비 검토, 장부 방식 판단, 성실신고확인 대상 확인, 공제 · 감면 검토. 신고 전에 예상 세액을 먼저 보여 드립니다.</p>
+            </div>
+            <span className="link-arrow">자세히</span>
+          </Link>
+          {" "}
+          <Link className="svc-row" to="/services/payroll.html">
+            <span className="num-badge">05</span>
+            <div>
+              <h3>강사 원천세 · 4대보험</h3>
+              <p>근로 · 사업소득 구분, 매월 원천세 신고, 간이지급명세서와 지급명세서 제출, 직원 4대보험 · 퇴직금 관리.</p>
+            </div>
+            <span className="link-arrow">자세히</span>
+          </Link>
+          {" "}
+          <Link className="svc-row" to="/services/incorporation.html">
+            <span className="num-badge">06</span>
+            <div>
+              <h3>법인전환 · 분원 확장</h3>
+              <p>매출 규모에 따른 개인 · 법인 세 부담 비교, 분원 · 프랜차이즈 운영 구조, 가족 공동사업을 검토합니다.</p>
+            </div>
+            <span className="link-arrow">자세히</span>
+          </Link>
+        </div>
+      </div>
+    </section>
+    <section className="section section--white">
+      <div className="container">
+        <div className="section__head reveal">
+          <p className="eyebrow">학원 성장 단계별</p>
+          <h2>지금 우리 학원에 필요한 업무는?</h2>
+        </div>
+        <div className="table-wrap reveal">
+          <table className="table">
+            <thead>
+              <tr>
+                <th>단계</th>
+                <th>이럴 때</th>
+                <th>먼저 볼 업무</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>개원 준비</th>
+                <td>상가 계약 전후, 교육청 등록 준비 중</td>
+                <td>
+                  <Link className="link-arrow" to="/services/opening.html">개원 · 사업자등록</Link>
+                </td>
+              </tr>
+              <tr>
+                <th>원장 단독 운영</th>
+                <td>강사 없이 혼자 가르치는 교습소 · 공부방</td>
+                <td>
+                  <Link className="link-arrow" to="/services/business-report.html">사업장현황신고</Link>
+                  {" "}·{" "}
+                  <Link className="link-arrow" to="/services/income-tax.html">종합소득세</Link>
+                </td>
+              </tr>
+              <tr>
+                <th>강사 채용</th>
+                <td>첫 강사를 뽑았거나 강사가 늘어나는 중</td>
+                <td>
+                  <Link className="link-arrow" to="/services/payroll.html">강사 원천세 · 4대보험</Link>
+                </td>
+              </tr>
+              <tr>
+                <th>매출 성장</th>
+                <td>수입금액이 커져 장부 방식이 바뀌거나 세금이 크게 늘어난 때</td>
+                <td>
+                  <Link className="link-arrow" to="/services/bookkeeping.html">기장 대행</Link>
+                  {" "}·{" "}
+                  <Link className="link-arrow" to="/services/income-tax.html">절세 설계</Link>
+                </td>
+              </tr>
+              <tr>
+                <th>확장</th>
+                <td>분원을 내거나 법인 운영을 고민할 때</td>
+                <td>
+                  <Link className="link-arrow" to="/services/incorporation.html">법인전환 · 분원 확장</Link>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+    </>
+  );
+}

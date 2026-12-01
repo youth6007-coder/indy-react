@@ -1,0 +1,15 @@
+{
+  "name": "react-projects",
+  "private": true,
+  "description": "react 폴더의 각 프로젝트를 이 폴더에서 바로 실행하기 위한 명령 모음",
+  "scripts": {
+    "dev:academy": "npm --prefix academy-tax-site run dev",
+    "dev:english": "npm --prefix english-course run dev",
+    "build:academy": "npm --prefix academy-tax-site run build",
+    "build:english": "npm --prefix english-course run build",
+    "build": "npm run build:academy && npm run build:english",
+    "preview:academy": "npm --prefix academy-tax-site run preview",
+    "preview:english": "npm --prefix english-course run preview",
+    "install:all": "npm --prefix academy-tax-site install && npm --prefix english-course install"
+  }
+}
